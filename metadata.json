@@ -1,0 +1,6 @@
+{
+  "name": "STREET DASH 3D",
+  "description": "A fast-paced 3D endless runner game set across vibrant city transit tracks with swipe lane switching, jumping, sliding, moving trains, and collectible gold coins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
